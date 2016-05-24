@@ -2,7 +2,7 @@
 
 ## Preface
 
-This is a Library for View and CustomView，it have some tools can help you operate view or help you custom view easily.
+This is a Library for View and CustomView，it has some tools can help you operate view or help you custom view easily.
 
 ## Tools list
 
