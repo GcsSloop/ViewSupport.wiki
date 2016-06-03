@@ -1,16 +1,15 @@
-# CanvasAidUtils
 
-这个是Canvas的辅助工具，目前主要功能是绘制一个辅助坐标系，主要有以下几个方法:
+这个是Canvas的辅助工具，目前主要功能是绘制一个辅助坐标系，有以下几个方法:
 
-方法                  | 摘要
----------------------|---------------------------------------------
-drawCoordinateSystem | 绘制一个坐标系用于检查视图位置
-setStyle             | 设置坐标系样式，包括x轴，y轴长度，线的宽度，线的颜色
-setLen               | 设置坐标轴长度
-setLineWidth         | 设置坐标轴线宽
-setLineColor         | 设置坐标轴颜色
-isDrawAid            | 判断当前是否会绘制辅助内容
-setDrawAid           | 设置是否绘制辅助内容，方便发布时去除辅助线
+方法                      | 摘要
+-------------------------|---------------------------------------------
+**drawCoordinateSystem** | 绘制一个坐标系用于检查视图位置
+setStyle                 | 设置坐标系样式，包括x轴，y轴长度，线的宽度，线的颜色
+setLen                   | 设置坐标轴长度
+setLineWidth             | 设置坐标轴线宽
+setLineColor             | 设置坐标轴颜色
+isDrawAid                | 判断当前是否会绘制辅助内容
+setDrawAid               | 设置是否绘制辅助内容，方便发布时去除辅助线
 
 ## drawCoordinateSystem
 
