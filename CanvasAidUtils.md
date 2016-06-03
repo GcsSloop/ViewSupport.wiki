@@ -1,13 +1,16 @@
 # CanvasAidUtils
 
-这个是Canvas的辅助工具，主要有以下几个方法:
+这个是Canvas的辅助工具，目前主要功能是绘制一个辅助坐标系，主要有以下几个方法:
 
 方法                  | 摘要
 ---------------------|---------------------------------------------
 drawCoordinateSystem | 绘制一个坐标系用于检查视图位置
 setStyle             | 设置坐标系样式，包括x轴，y轴长度，线的宽度，线的颜色
-isDraw               | 判断当前是否会绘制辅助内容
-setIsDraw            | 设置是否绘制辅助内容，方便发布时去除辅助线
+setLen               | 设置坐标轴长度
+setLineWidth         | 设置坐标轴线宽
+setLineColor         | 设置坐标轴颜色
+isDrawAid            | 判断当前是否会绘制辅助内容
+setDrawAid           | 设置是否绘制辅助内容，方便发布时去除辅助线
 
 ## drawCoordinateSystem
 
@@ -22,11 +25,36 @@ PS: 绘制坐标系所绘制的是当前状态下的坐标系，画布操作可�
  CanvasAidUtils.drawCoordinateSystem(canvas);   // <- 绘制辅助坐标系
 ```
 
-## setStyle
-
-由于安卓设备屏幕大小不一，而且绘制时由于背景等因素，默认绘制坐标系状态不能够满足要求，可以使用 `setStyle` 方法来自定义坐标系样式。
+![](http://ww3.sinaimg.cn/large/005Xtdi2jw1f4hpl0gchlj308c0etaa3.jpg)
 
 
+## 样式
+
+由于安卓设备屏幕大小活着其他因素，导致默认状态不能够满足要求的情况，可以使用 `setStyle` 方法来自定义坐标系样式。
+
+可以定制选项包括:
+
+参数       | 摘要
+----------|--------------
+lenX      | X坐标轴长度
+lenY      | Y坐标轴长度
+lineWidth | 坐标轴线的宽度
+lineColor | 坐标轴线的长度
+
+如:
+``` java
+CanvasAidUtils.setStyle(200,200,3, Color.RED);
+```
+
+如果只需要改变单一的内容，则使用对应的函数即可。
+
+## 移除辅助内容
+
+我们在制作完成时通常需要移除辅助内容，一般来说都是注释或者删除掉辅助的内容，但是再次开发时又需要添加回来，比较麻烦，所以这里提供了一种更加便捷的方案，你可以通过 `setDrawAid` 方法来控制是否会知辅助内容，如果设置为 `false` 则表示不绘制，如:
+
+``` java
+CanvasAidUtils.setDrawAid(false);
+```
  
 
 
