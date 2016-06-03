@@ -18,3 +18,11 @@ public void drawLine(PointF p1, PointF p2, Paint paint)
 
     canvasUtils.drawLine(p1,p2,mDeafultPaint);
 ```
+
+![](http://ww2.sinaimg.cn/large/005Xtdi2jw1f4i5nqyjkwj30dw0nhgm9.jpg)
+
+<br/>
+<br/>
+<br/>
+
+
