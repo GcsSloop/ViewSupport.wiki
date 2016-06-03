@@ -24,7 +24,7 @@ PS: 绘制坐标系所绘制的是当前状态下的坐标系，画布操作可�
  CanvasAidUtils.drawCoordinateSystem(canvas);   // <- 绘制辅助坐标系
 ```
 
-![](http://ww2.sinaimg.cn/large/005Xtdi2jw1f4i52ivrimj30dw0nhjs2.jpg)
+![](http://ww4.sinaimg.cn/large/005Xtdi2jw1f4i5aypzo9j30dw0nhmxt.jpg)
 
 
 ## 设置样式
