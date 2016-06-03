@@ -11,7 +11,7 @@ setLineColor             | 设置坐标轴颜色
 isDrawAid                | 判断当前是否会绘制辅助内容
 setDrawAid               | 设置是否绘制辅助内容，方便发布时去除辅助线
 
-## drawCoordinateSystem
+## 绘制坐标系
 
 绘制辅助坐标系:
 
@@ -27,7 +27,7 @@ PS: 绘制坐标系所绘制的是当前状态下的坐标系，画布操作可�
 ![](http://ww3.sinaimg.cn/large/005Xtdi2jw1f4hpl0gchlj308c0etaa3.jpg)
 
 
-## 样式
+## 设置样式
 
 由于安卓设备屏幕大小活着其他因素，导致默认状态不能够满足要求的情况，可以使用 `setStyle` 方法来自定义坐标系样式。
 
@@ -56,6 +56,8 @@ CanvasAidUtils.setDrawAid(false);
 ```
  
 
-
+<br/>
+<br/>
+<br/>
 
 
