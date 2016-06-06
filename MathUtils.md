@@ -1,8 +1,12 @@
 数学工具，封装来一些常用的数学相关的方法:
 
-方法 | 摘要
----|---
-angle2Radian |
-radian2Angle |
-getDistance |
-getRadian |
+方法                 | 摘要
+--------------------|------------------------------------
+angle2Radian        | 角度值转换为弧度值
+radian2Angle        | 弧度值转换为角度值
+getDistance         | 获得两点之间距离
+getRadian           | 获得线段与水平线之间夹角的弧度值
+getPointByCutLength | 获取某一条直线上距离起点一定距离的某点的位置
+
+
+
