@@ -3,9 +3,11 @@
 
 方法                      | 摘要
 -------------------------|---------------------------------------------
-**drawCoordinateSystem** | 绘制一个坐标系用于检查视图位置
+~~drawCoordinateSystem~~ | (已废弃)绘制一个坐标系用于检查视图位置
+**drawCoordinateSpace**  | 绘制一个坐标系用于检查视图位置
 setStyle                 | 设置坐标系样式，包括x轴，y轴长度，线的宽度，线的颜色
-setLen                   | 设置坐标轴长度
+~~setLen~~               | (已废弃)设置坐标轴长度
+setCoordinateLen         | 设置坐标轴长度，区分正负轴
 setLineWidth             | 设置坐标轴线宽
 setLineColor             | 设置坐标轴颜色
 isDrawAid                | 判断当前是否会绘制辅助内容
@@ -21,7 +23,7 @@ PS: 绘制坐标系所绘制的是当前状态下的坐标系，画布操作可�
 ``` java
  canvas.translate(mViewWidth/2,mViewHeight/2);  // 移动画布
 
- CanvasAidUtils.drawCoordinateSystem(canvas);   // <- 绘制辅助坐标系
+ CanvasAidUtils.drawCoordinateSpace(canvas);   // <- 绘制辅助坐标系
 ```
 
 ![](http://ww4.sinaimg.cn/large/005Xtdi2jw1f4i5aypzo9j30dw0nhmxt.jpg)
@@ -35,8 +37,10 @@ PS: 绘制坐标系所绘制的是当前状态下的坐标系，画布操作可�
 
 参数       | 摘要
 ----------|--------------
-lenX      | X坐标轴长度
-lenY      | Y坐标轴长度
+lenX      | X正坐标轴长度
+lenNX     | X负坐标轴长度
+lenY      | Y正坐标轴长度
+lenNY     | Y负坐标轴长度
 lineWidth | 坐标轴线的宽度
 lineColor | 坐标轴线的长度
 
