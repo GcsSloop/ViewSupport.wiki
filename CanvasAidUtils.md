@@ -3,12 +3,9 @@
 
 方法                       | 摘要
 --------------------------|---------------------------------------------
-~~drawCoordinateSystem~~  | (已废弃)绘制一个坐标系用于检查视图位置
-**drawCoordinateSpace**   | 绘制一个2D坐标系用于检查视图位置
+**draw2DCoordinateSpace** | 绘制一个2D坐标系用于检查视图位置
 **draw3DCoordinateSpace** | 绘制一个3D坐标系用于检查视图位置
-~~setStyle~~              | (已废弃)设置坐标系样式，包括x轴，y轴长度，线的宽度，线的颜色
-~~setLen~~                | (已废弃)设置坐标轴长度
-setCoordinateLen          | 设置2D坐标轴长度，区分正负轴
+set2DCoordinateLen        | 设置2D坐标轴长度，区分正负轴
 set3DCoordinateLen        | 设置3D坐标轴长度，区分正负轴
 setLineWidth              | 设置坐标轴线宽
 setLineColor              | 设置坐标轴颜色
@@ -25,7 +22,7 @@ PS: 绘制坐标系所绘制的是当前状态下的坐标系，画布操作可�
 ``` java
  canvas.translate(mViewWidth/2,mViewHeight/2);  // 移动画布
 
- CanvasAidUtils.drawCoordinateSpace(canvas);   // <- 绘制辅助坐标系
+ CanvasAidUtils.draw2DCoordinateSpace(canvas);   // <- 绘制辅助坐标系
 ```
 
 ![](http://ww4.sinaimg.cn/large/005Xtdi2jw1f4i5aypzo9j30dw0nhmxt.jpg)
