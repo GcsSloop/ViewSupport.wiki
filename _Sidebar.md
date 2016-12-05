@@ -7,6 +7,8 @@
 * [DensityUtils](https://github.com/GcsSloop/ViewSupport/wiki/DensityUtils)
 * [MathUtils](https://github.com/GcsSloop/ViewSupport/wiki/MathUtils)
 * [ViewUtils](https://github.com/GcsSloop/ViewSupport/wiki/ViewUtils)
+* [ApiHelper](https://github.com/GcsSloop/ViewSupport/wiki/ApiHelper)
+* [MotionEventHelper](https://github.com/GcsSloop/ViewSupport/wiki/MotionEventHelper)
 
 
 ## About Me
