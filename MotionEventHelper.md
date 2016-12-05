@@ -1,6 +1,6 @@
 MotionEvent 辅助类，帮助 MotionEvent 中的坐标执行坐标变换。
 
-> 拷贝自 [GoogleSource - ApiHelper](https://android.googlesource.com/platform/packages/apps/Camera2/+/b50b5cb/src/com/android/camera/util/MotionEventHelper.java)
+> 拷贝自 [GoogleSource - MotionEventHelper](https://android.googlesource.com/platform/packages/apps/Camera2/+/b50b5cb/src/com/android/camera/util/MotionEventHelper.java)
 
 | 方法             | 摘要                                  |
 | -------------- | ----------------------------------- |
