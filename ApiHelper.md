@@ -4,6 +4,11 @@
 
 在原类的基础上开放了几个方法，用于检查一个类是否拥有某个字段或者某个方法。
 
+| 方法        | 摘要            |
+| --------- | ------------- |
+| hasField  | 判断某个类是否拥有某个字段 |
+| hasMethod | 判断某个类是否拥有某个方法 |
+
 
 ``` java
 public class TestApiHelperActivity extends BaseActivity{
